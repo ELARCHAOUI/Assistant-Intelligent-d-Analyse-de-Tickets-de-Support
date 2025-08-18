@@ -39,4 +39,4 @@ Ce projet met en œuvre un pipeline de Data Science complet, de la gestion des d
 
 ##  Contact
 
-[EL ARCHAOUI] - [https://www.linkedin.com/in/mohamed-el-archaoui/]
+EL ARCHAOUI - https://www.linkedin.com/in/mohamed-el-archaoui/
